@@ -1,0 +1,18 @@
+{
+  "name": "task-2",
+  "version": "1.0.0",
+  "scripts": {
+    "dev": "vite",
+    "build": "node build.js",
+    "deploy": "npx netlify-cli deploy --dir=dist --prod"
+  },
+  "dependencies": {
+    "nunjucks": "^3.2.4",
+    "vite": "^8.0.8"
+  },
+  "devDependencies": {
+    "@vituum/vite-plugin-nunjucks": "^2.0.1",
+    "vite-plugin-nunjucks": "^0.2.0",
+    "vituum": "^2.0.1"
+  }
+}
